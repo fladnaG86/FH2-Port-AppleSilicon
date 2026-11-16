@@ -468,3 +468,14 @@ insieme. `FH2_KEYBOARD=0` lascia i gamepad di Wine come sono.
 ### Licenza
 
 [MIT](LICENSE) per il codice di questo repository.
+
+## Support / Supporto
+
+If this project is useful to you, you can support my work by buying me a coffee and/or starring this repository, which helps other Mac players find it.
+
+Se questo progetto ti è utile, puoi sostenere il mio lavoro offrendomi un caffè e/o mettendo una stella al repository, così altri giocatori Mac lo trovano più facilmente.
+
+<p>
+  <a href="https://ko-fi.com/mauriziolante"><img src=".github/assets/support-kofi.svg" height="44" alt="Buy me a coffee on Ko-fi"></a>
+  <a href="https://www.linkedin.com/in/maurizio-lanterna-1a519323b/"><img src=".github/assets/support-linkedin.svg" height="44" alt="Maurizio on LinkedIn"></a>
+</p>
